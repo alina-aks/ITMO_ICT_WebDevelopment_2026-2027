@@ -1,0 +1,1767 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr2/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Отчёт - Веб-программирование. Аксянова Алина. K3340</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no3-rest-api" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Аксянова Алина. K3340" class="md-header__button md-logo" aria-label="Веб-программирование. Аксянова Алина. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Аксянова Алина. K3340
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Аксянова Алина. K3340" class="md-nav__button md-logo" aria-label="Веб-программирование. Аксянова Алина. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Аксянова Алина. K3340
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Предметная область
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Технологии и структура проекта
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модель базы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Модель базы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связи и ограничения
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Эндпоинты API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Эндпоинты API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Предметные ресурсы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Дополнительные операции
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Работа со справочниками
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Работа со справочниками">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Добавление вершины
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Изменение вершины и альпиниста
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные GET-запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Вложенные GET-запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «один ко многим» - маршрут и его точки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «многие ко многим» - группа и альпинисты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Планирование и проведение восхождения
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Планирование и проведение восхождения">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Планирование
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация старта
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Завершение и результаты
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Просмотр инцидента
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Аналитические запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#no1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №1. Альпинисты, участвовавшие в восхождениях за период
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №2. Восхождения за период
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №3. Количество альпинистов, побывавших на каждой горе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №4. Вершины без успешных восхождений
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №5. Количество восхождений каждого альпиниста на каждую гору
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отчёт по горам за период
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и аутентификация
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Регистрация и аутентификация">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация пользователя
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вход по токену и получение профиля
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Предметная область
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Технологии и структура проекта
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модель базы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Модель базы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связи и ограничения
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Эндпоинты API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Эндпоинты API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Предметные ресурсы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Дополнительные операции
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Работа со справочниками
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Работа со справочниками">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Добавление вершины
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Изменение вершины и альпиниста
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные GET-запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Вложенные GET-запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «один ко многим» - маршрут и его точки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «многие ко многим» - группа и альпинисты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Планирование и проведение восхождения
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Планирование и проведение восхождения">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Планирование
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация старта
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Завершение и результаты
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Просмотр инцидента
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Аналитические запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#no1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №1. Альпинисты, участвовавшие в восхождениях за период
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №2. Восхождения за период
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №3. Количество альпинистов, побывавших на каждой горе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №4. Вершины без успешных восхождений
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#no5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запрос №5. Количество восхождений каждого альпиниста на каждую гору
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отчёт по горам за период
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и аутентификация
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Регистрация и аутентификация">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация пользователя
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вход по токену и получение профиля
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no3-rest-api">Лабораторная работа №3. Реализация REST API альпинистского клуба</h1>
+<p><strong>Вариант №15  «Альпинистский клуб»</strong>  </p>
+<h2 id="_1">Цель работы</h2>
+<p>Разработать серверную часть приложения для администратора альпинистского клуба с помощью Django и Django REST Framework. Реализовать хранение данных в PostgreSQL, регистрацию и вход по токену, аналитические запросы и отчёт о восхождениях за выбранный период.</p>
+<h2 id="_2">Предметная область</h2>
+<p>Клуб организует групповые восхождения. Для каждого выхода администратор выбирает маршрут, формирует группу и задаёт плановое время начала и окончания. В группу могут входить альпинисты из разных клубов.</p>
+<p>В день выхода администратор отмечает, кто фактически вышел на маршрут. После возвращения он фиксирует время окончания, результат каждого участника и сведения о происшествиях. По этим данным можно узнать, кто участвовал в восхождении, кто достиг вершины и сколько человек входило в каждую группу.</p>
+<p>В работе использован учебный пример восхождения группы «Эльбрус-1». В группе два альпиниста - Анна Лесная и Иван Соколов. Оба вышли на маршрут, Анна достигла вершины, а Иван получил травму и прекратил подъём. Этот пример позволяет проверить разницу между численностью группы и количеством альпинистов, достигших вершины.</p>
+<h2 id="_3">Технологии и структура проекта</h2>
+<table>
+<thead>
+<tr>
+<th>Компонент</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python 3.10, Django 3.2.25</td>
+<td>Модели данных, миграции и серверная логика</td>
+</tr>
+<tr>
+<td>Django REST Framework 3.14.0</td>
+<td>Сериализация данных, обработка HTTP-запросов и проверка прав</td>
+</tr>
+<tr>
+<td>PostgreSQL 14.14</td>
+<td>Хранение данных</td>
+</tr>
+<tr>
+<td>Djoser и токены DRF</td>
+<td>Регистрация, вход по токену и получение текущего пользователя</td>
+</tr>
+<tr>
+<td>MkDocs</td>
+<td>Документация проекта</td>
+</tr>
+</tbody>
+</table>
+<p>Код задания расположен в <code>laboratory_work_3/climbing_club/</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config/settings.py</code></td>
+<td>Подключение PostgreSQL, приложений и способов аутентификации</td>
+</tr>
+<tr>
+<td><code>config/urls.py</code></td>
+<td>Подключение API клуба и адресов Djoser</td>
+</tr>
+<tr>
+<td><code>climbing/models.py</code></td>
+<td>Модели, связи и ограничения целостности</td>
+</tr>
+<tr>
+<td><code>climbing/migrations/0001_initial.py</code></td>
+<td>Миграция для создания предметных таблиц</td>
+</tr>
+<tr>
+<td><code>climbing/serializers.py</code></td>
+<td>Поля запросов и ответов, вложенные объекты, проверка входных данных</td>
+</tr>
+<tr>
+<td><code>climbing/views.py</code></td>
+<td>CRUD-операции, регистрация старта и завершения, аналитика и отчёт</td>
+</tr>
+<tr>
+<td><code>climbing/urls.py</code></td>
+<td>Регистрация представлений в <code>DefaultRouter</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">Модель базы данных</h2>
+<p>Схема содержит девять предметных таблиц. На ней также показаны две служебные таблицы, которые используются для аутентификации и записи автора восхождения.</p>
+<p><img alt="ER-диаграмма базы данных альпинистского клуба" src="../../images/lr3/schema.png" /></p>
+<p><a href="../../images/lr3/schema.png">Открыть ER-диаграмму </a></p>
+<table>
+<thead>
+<tr>
+<th>Таблица</th>
+<th>Какие данные хранит</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>climbing_club</code></td>
+<td>Название клуба, страну, город, имя контактного лица, почту и телефон</td>
+</tr>
+<tr>
+<td><code>climbing_climber</code></td>
+<td>ФИО, адрес и клуб альпиниста</td>
+</tr>
+<tr>
+<td><code>climbing_mountain</code></td>
+<td>Название горы, высоту в метрах, страну и район</td>
+</tr>
+<tr>
+<td><code>climbing_route</code></td>
+<td>Название и описание маршрута, ссылку на целевую гору</td>
+</tr>
+<tr>
+<td><code>climbing_routepoint</code></td>
+<td>Маршрут, порядковый номер точки, название, широту и долготу</td>
+</tr>
+<tr>
+<td><code>climbing_team</code></td>
+<td>Название группы и клуб-организатор</td>
+</tr>
+<tr>
+<td><code>climbing_membership</code></td>
+<td>Группу, альпиниста и его статус в конкретном выходе</td>
+</tr>
+<tr>
+<td><code>climbing_ascent</code></td>
+<td>Группу, маршрут, плановое и фактическое время, итог группы, пояснение, автора записи и время изменений</td>
+</tr>
+<tr>
+<td><code>climbing_incident</code></td>
+<td>Участника конкретного выхода, вид, время и описание происшествия</td>
+</tr>
+<tr>
+<td><code>auth_user</code></td>
+<td>Учётную запись пользователя и признаки доступа</td>
+</tr>
+<tr>
+<td><code>authtoken_token</code></td>
+<td>Токен DRF и ссылку на учётную запись пользователя</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_5">Связи и ограничения</h3>
+<ul>
+<li>У горы может быть несколько маршрутов. Один маршрут может использоваться в разных восхождениях. Гора выхода определяется через маршрут.</li>
+<li>У маршрута может быть несколько контрольных точек. Пара <code>route_id</code> и <code>position</code> уникальна, поэтому у каждой точки есть своё место в последовательности.</li>
+<li>Группа и альпинист связаны отношением «многие ко многим» через <code>Membership</code>. Пара <code>team_id</code> и <code>climber_id</code> уникальна. Один альпинист может входить в разные группы, а результат хранится отдельно для каждого выхода.</li>
+<li>Группа формируется для одного восхождения. Поле <code>team</code> в модели <code>Ascent</code> задано как <code>OneToOneField</code>.</li>
+<li>Для одного участника можно зарегистрировать несколько инцидентов. По <code>membership_id</code> определяются человек и группа. Общие обстоятельства выхода хранятся в поле <code>group_notes</code>.</li>
+<li>Плановое окончание должно быть позже планового начала. Фактическое окончание допускается при указанном фактическом начале и должно быть позже него. Эти правила закреплены ограничениями <code>CheckConstraint</code>.</li>
+</ul>
+<h2 id="api">Эндпоинты API</h2>
+<p>Рабочие операции клуба доступны пользователю с правами сотрудника (<code>is_staff</code>). Представления используют <code>IsAdminUser</code>. В браузерном интерфейсе DRF доступен вход через сессию, а программный клиент может передать токен в заголовке <code>Authorization</code>.</p>
+<h3 id="_6">Предметные ресурсы</h3>
+<p>Для ресурсов с CRUD-операциями адрес списка поддерживает <code>GET</code> и <code>POST</code>. Адрес записи с <code>/{id}/</code> поддерживает <code>GET</code>, <code>PUT</code>, <code>PATCH</code> и <code>DELETE</code>. Например, <code>POST /api/mountains/</code> создаёт вершину, а <code>PATCH /api/mountains/2/</code> изменяет отдельные поля записи №2.</p>
+<table>
+<thead>
+<tr>
+<th>Адрес списка</th>
+<th>Ресурс</th>
+<th>Особенности</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/api/clubs/</code></td>
+<td>Клубы</td>
+<td>Контакты клуба и сведения о его местонахождении</td>
+</tr>
+<tr>
+<td><code>/api/climbers/</code></td>
+<td>Альпинисты</td>
+<td>Персональные данные и принадлежность к клубу</td>
+</tr>
+<tr>
+<td><code>/api/mountains/</code></td>
+<td>Горы</td>
+<td>Название, высота и местонахождение</td>
+</tr>
+<tr>
+<td><code>/api/routes/</code></td>
+<td>Маршруты</td>
+<td>При чтении возвращается вложенный список точек</td>
+</tr>
+<tr>
+<td><code>/api/route-points/</code></td>
+<td>Точки маршрутов</td>
+<td>Каждая точка привязана к маршруту и имеет порядковый номер</td>
+</tr>
+<tr>
+<td><code>/api/teams/</code></td>
+<td>Группы</td>
+<td>При чтении возвращается состав группы</td>
+</tr>
+<tr>
+<td><code>/api/memberships/</code></td>
+<td>Участие в группе</td>
+<td>Связывает группу с альпинистом и хранит его статус</td>
+</tr>
+<tr>
+<td><code>/api/ascents/</code></td>
+<td>Восхождения</td>
+<td>При создании автор записи определяется по текущему пользователю</td>
+</tr>
+<tr>
+<td><code>/api/incidents/</code></td>
+<td>Инциденты</td>
+<td>Доступны список и карточка через <code>GET</code>. Запись создаётся при завершении восхождения</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_7">Дополнительные операции</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Адрес</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/ascents/{id}/start/</code></td>
+<td>Зарегистрировать фактическое начало и отметить вышедших участников</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/ascents/{id}/finish/</code></td>
+<td>Завершить восхождение, записать результаты и инциденты</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/climbers/by-period/</code></td>
+<td>Получить участников восхождений за период</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/ascents/by-period/</code></td>
+<td>Получить восхождения за период</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/mountains/summit-counts/</code></td>
+<td>Подсчитать уникальных альпинистов, достигших каждой вершины</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/mountains/unclimbed/</code></td>
+<td>Получить вершины без зарегистрированных успешных восхождений</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/climbers/ascent-counts/</code></td>
+<td>Подсчитать успешные восхождения каждого альпиниста на каждую гору</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/mountains/report/</code></td>
+<td>Сформировать отчёт по горам и группам за период</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_8">Работа со справочниками</h2>
+<h3 id="_9">Добавление вершины</h3>
+<p>Через <code>POST /api/mountains/</code> создана запись об Эльбрусе. В запросе переданы название, страна, район и высота 5642 м. Сервер вернул <code>201 Created</code> и присвоил горе <code>id: 1</code>. Этот идентификатор использован при создании маршрута.</p>
+<p><img alt="Создание записи об Эльбрусе через POST" src="../../images/lr3/1.png" /></p>
+<h3 id="_10">Изменение вершины и альпиниста</h3>
+<p>Для проверки частичного обновления выполнен <code>PATCH /api/mountains/2/</code>. У записи «Учебная вершина» высота изменена с 3200 до 3210 м. Сервер вернул обновлённую карточку со статусом <code>200 OK</code>.</p>
+<p><img alt="Изменение высоты Учебной вершины" src="../../images/lr3/15.png" /></p>
+<p>Запрос <code>PATCH /api/climbers/2/</code> изменил адрес Ивана Соколова. В ответе видны идентификатор альпиниста, его клуб, имя и обновлённый адрес.</p>
+<p><img alt="Изменение адреса альпиниста" src="../../images/lr3/16.png" /></p>
+<h2 id="get-">Вложенные GET-запросы</h2>
+<h3 id="-">Связь «один ко многим» - маршрут и его точки</h3>
+<p>Запрос <code>GET /api/routes/1/</code> возвращает карточку маршрута и массив <code>points</code>. В <code>RouteSerializer</code> используется обратная связь <code>Route.points</code>, заданная через <code>related_name</code> в модели <code>RoutePoint</code>. Точки упорядочены по полю <code>position</code>.</p>
+<p>Для учебного маршрута на Эльбрус получены две точки. Стартовая точка занимает позицию 1, контрольная точка позицию 2.</p>
+<p><img alt="Получение маршрута с упорядоченным списком точек" src="../../images/lr3/2.png" /></p>
+<h3 id="-_1">Связь «многие ко многим» - группа и альпинисты</h3>
+<p>Запрос <code>GET /api/teams/1/</code> возвращает группу «Эльбрус-1» и вложенный массив <code>memberships</code>. Каждая запись содержит идентификатор альпиниста, его имя и статус участия. Промежуточная модель позволяет хранить собственный результат человека для каждого выхода.</p>
+<p>На этапе формирования группы Анна Лесная и Иван Соколов имели статус <code>planned</code>.</p>
+<p><img alt="Получение состава группы и статусов участников" src="../../images/lr3/3.png" /></p>
+<h2 id="_11">Планирование и проведение восхождения</h2>
+<h3 id="_12">Планирование</h3>
+<p>Запрос <code>POST /api/ascents/</code> связывает группу с маршрутом и задаёт плановое время. В примере для маршрута №1 и группы №1 запланирован выход 15 декабря 2026 года с 08:00 до 16:00 по Москве.</p>
+<p>Сервер вернул <code>201 Created</code>, рассчитанную продолжительность <code>08:00:00</code> и идентификатор администратора в поле <code>created_by</code>. В представлении автор заполняется из <code>request.user</code>. Временные отметки в ответах API отображаются в UTC, поэтому плановому началу в 08:00 по Москве соответствует значение <code>05:00:00Z</code>.</p>
+<p><img alt="Планирование восхождения, продолжительность и автор записи" src="../../images/lr3/4.png" /></p>
+<h3 id="_13">Регистрация старта</h3>
+<p>В <code>POST /api/ascents/1/start/</code> передаются фактическое время старта и идентификаторы записей участия из <code>memberships</code>. В учебном примере переданы следующие данные:</p>
+<pre><code class="language-json">{
+  &quot;actual_start&quot;: &quot;2026-12-15T08:15:00+03:00&quot;,
+  &quot;started_memberships&quot;: [1, 2]
+}
+</code></pre>
+<p>Сервис проверяет принадлежность участников группе. Для перечисленных участников устанавливается <code>started</code>, для остальных членов этой группы - <code>absent</code>. Фактическое начало и статусы записываются в одной транзакции.</p>
+<h3 id="_14">Завершение и результаты</h3>
+<p>Запрос <code>POST /api/ascents/1/finish/</code> принимает фактическое окончание, персональные результаты и сведения о происшествиях. Для каждого вышедшего участника требуется ровно один результат. Если указан инцидент, его время должно попадать в интервал восхождения, а для группы нужно заполнить пояснение.</p>
+<p>В примере Анна получила результат <code>summited</code>, Иван <code>unsuccessful</code>. По принятому правилу группа получает результат <code>summited</code>, если хотя бы один её участник достиг вершины. Выход завершился в 15:45 по Москве. Фактическая продолжительность составила 7 часов 30 минут при плане 8 часов.</p>
+<p>Метод <code>finish</code> использует <code>transaction.atomic</code>: персональные результаты, инциденты и итог группы сохраняются одной операцией.</p>
+<p><img alt="Завершение восхождения и фиксация результата группы" src="../../images/lr3/5.png" /></p>
+<h3 id="_15">Просмотр инцидента</h3>
+<p>Запрос <code>GET /api/incidents/</code> вернул запись о травме Ивана Соколова. В ответе указаны <code>membership: 2</code>, <code>ascent_id: 1</code>, вид происшествия <code>injury</code>, время и описание. Имя альпиниста и номер восхождения сериализатор получает через связанные модели.</p>
+<p><img alt="Инцидент с участником конкретного восхождения" src="../../images/lr3/6.png" /></p>
+<h2 id="_16">Аналитические запросы</h2>
+<p>Для запросов №1 и №2 используются параметры <code>date_from</code> и <code>date_to</code> в формате <code>YYYY-MM-DD</code>. Обе даты включаются в период по московскому времени. В выборку входит выход, если его фактический интервал пересекается с заданным периодом. Планируемые выходы без фактического старта в выборку не включаются.</p>
+<p>Для запросов №3, №4 и №5 достижение вершины определяется по персональному результату <code>summited</code>.</p>
+<h3 id="no1">Запрос №1. Альпинисты, участвовавшие в восхождениях за период</h3>
+<p><code>GET /api/climbers/by-period/?date_from=2026-12-15&amp;date_to=2026-12-15</code></p>
+<p>Запрос возвращает альпинистов со статусами участия <code>started</code>, <code>summited</code> или <code>unsuccessful</code>. Метод <code>distinct()</code> исключает повтор одного человека при нескольких выходах. За 15 декабря получены Анна и Иван: оба фактически участвовали в восхождении.</p>
+<p><img alt="Альпинисты, участвовавшие в восхождениях за период" src="../../images/lr3/10.png" /></p>
+<h3 id="no2">Запрос №2. Восхождения за период</h3>
+<p><code>GET /api/ascents/by-period/?date_from=2026-12-15&amp;date_to=2026-12-15</code></p>
+<p>Восхождения выводятся по фактическому времени начала. За выбранный день получена одна запись - восхождение №1 группы «Эльбрус-1». В ответе присутствуют фактические начало и окончание, результат и пояснение о группе.</p>
+<p><img alt="Восхождения за выбранный период" src="../../images/lr3/11.png" /></p>
+<h3 id="no3">Запрос №3. Количество альпинистов, побывавших на каждой горе</h3>
+<p><code>GET /api/mountains/summit-counts/</code></p>
+<p>Для каждой горы подсчитываются уникальные альпинисты с результатом <code>summited</code>. В Django ORM используется <code>Count</code> с условием по результату и параметром <code>distinct=True</code>. Повторный успешный выход одного человека на ту же гору не увеличивает число уникальных альпинистов.</p>
+<p>На момент проверки в справочнике был Эльбрус. Получено значение <code>climber_count: 1</code>, поскольку вершины достигла Анна.</p>
+<p><img alt="Количество уникальных альпинистов, достигших вершины" src="../../images/lr3/7.png" /></p>
+<h3 id="no4">Запрос №4. Вершины без успешных восхождений</h3>
+<p><code>GET /api/mountains/unclimbed/</code></p>
+<p>Запрос возвращает горы, для которых отсутствуют участники с результатом <code>summited</code>. Для проверки добавлена вторая гора - «Учебная вершина». В ответ вошла только она. Для Эльбруса в базе уже зарегистрирован успешный результат.</p>
+<p><img alt="Вершины без зарегистрированных успешных восхождений" src="../../images/lr3/8.png" /></p>
+<h3 id="no5">Запрос №5. Количество восхождений каждого альпиниста на каждую гору</h3>
+<p><code>GET /api/climbers/ascent-counts/</code></p>
+<p>Успешные выходы группируются по альпинисту и горе. В ответ включаются также пары с нулевым результатом. В отличие от запроса №3, повторный успешный выход того же человека на ту же вершину увеличивает его личный счётчик.</p>
+<table>
+<thead>
+<tr>
+<th>Альпинист</th>
+<th style="text-align: right;">Эльбрус</th>
+<th style="text-align: right;">Учебная вершина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Анна Лесная</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Иван Соколов</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Количество успешных восхождений каждого альпиниста на каждую гору" src="../../images/lr3/9.png" /></p>
+<h2 id="_17">Отчёт по горам за период</h2>
+<p><code>GET /api/mountains/report/?date_from=2026-12-15&amp;date_to=2026-12-15</code></p>
+<p>Для каждой горы отчёт возвращает список групп, чьи восхождения пересекаются с выбранным периодом. Группы располагаются в хронологическом порядке по фактическому началу. Для каждого выхода выводятся идентификатор восхождения, группа, время старта и численность состава.</p>
+<p>Поле <code>member_count</code> рассчитывается по записям <code>Membership</code>. Поле <code>total_participations</code> содержит сумму численности всех показанных групп. Один человек, входивший в две группы за период, учитывается в общем итоге дважды.</p>
+<table>
+<thead>
+<tr>
+<th>Гора</th>
+<th>Группа</th>
+<th style="text-align: right;">Число членов группы</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Эльбрус</td>
+<td>Эльбрус-1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Учебная вершина</td>
+<td>Выходов за период нет</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Общий итог за 15 декабря - 2 участия. Иван включён в состав группы независимо от личного результата. Поэтому для Эльбруса в отчёте указаны два участника, а в запросе №3 - один человек, достигший вершины.</p>
+<p><img alt="Отчёт по горам с численностью групп и общим итогом" src="../../images/lr3/12.png" /></p>
+<h2 id="_18">Регистрация и аутентификация</h2>
+<p>Для работы с учётными записями подключён Djoser. В настройках DRF указаны <code>TokenAuthentication</code> для запросов с токеном и <code>SessionAuthentication</code> для браузерного интерфейса.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Адрес</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST</code></td>
+<td><code>/auth/users/</code></td>
+<td>Регистрация пользователя</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/auth/token/login/</code></td>
+<td>Получение токена по имени пользователя и паролю</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/auth/users/me/</code></td>
+<td>Получение данных текущего пользователя</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/auth/token/logout/</code></td>
+<td>Выход и удаление токена</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_19">Регистрация пользователя</h3>
+<p>Запрос <code>POST /auth/users/</code> создал учебную учётную запись <code>climber_demo</code>. Сервер вернул <code>201 Created</code>, идентификатор <code>2</code>, имя пользователя и адрес электронной почты.</p>
+<p><img alt="Регистрация пользователя через Djoser" src="../../images/lr3/13.png" /></p>
+<h3 id="_20">Вход по токену и получение профиля</h3>
+<p>После запроса <code>POST /auth/token/login/</code> клиент получил токен и передал его в заголовке следующего запроса:</p>
+<pre><code class="language-http">Authorization: Token &lt;токен&gt;
+</code></pre>
+<p>Запрос <code>GET /auth/users/me/</code> вернул <code>200 OK</code> и профиль пользователя <code>climber_demo</code> с <code>id: 2</code>. Проверка выполнена из терминала без браузерной сессии администратора.</p>
+<p><img alt="Получение токена и проверка текущего пользователя" src="../../images/lr3/14.png" /></p>
+<h2 id="_21">Вывод</h2>
+<p>Разработан REST API для учёта восхождений альпинистского клуба. На примере группы «Эльбрус-1» проверен полный цикл выхода: планирование, регистрация старта, сохранение персональных результатов и фиксация инцидента. Выполнены пять аналитических запросов и сформирован отчёт по горам за период. Проверены вложенные ответы для связей «один ко многим» и «многие ко многим», регистрация пользователя и получение его профиля по токену.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
