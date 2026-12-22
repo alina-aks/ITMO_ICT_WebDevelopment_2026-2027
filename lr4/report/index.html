@@ -1,0 +1,1888 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr3/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Отчёт - Веб-программирование. Аксянова Алина. K3340</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no4-vuejs" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Аксянова Алина. K3340" class="md-header__button md-logo" aria-label="Веб-программирование. Аксянова Алина. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Аксянова Алина. K3340
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Аксянова Алина. K3340" class="md-nav__button md-logo" aria-label="Веб-программирование. Аксянова Алина. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Аксянова Алина. K3340
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Описание приложения
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Используемые технологии
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура проекта
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Структура проекта">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Основные файлы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Страницы приложения
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Настройка взаимодействия с серверной частью
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализованные интерфейсы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Реализованные интерфейсы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Главная страница
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Личный кабинет
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Управление горами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Управление маршрутами и контрольными точками
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Управление альпинистскими клубами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Управление альпинистами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Управление группами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Планирование восхождений
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Регистрация начала и завершения восхождения
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Происшествия
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Аналитика
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Отчёты за выбранный период
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Используемые эндпоинты REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Используемые эндпоинты REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Управление данными клуба
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитика и отчёты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Описание приложения
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Используемые технологии
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура проекта
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Структура проекта">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Основные файлы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Страницы приложения
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Настройка взаимодействия с серверной частью
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализованные интерфейсы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Реализованные интерфейсы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Главная страница
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Личный кабинет
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Управление горами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Управление маршрутами и контрольными точками
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Управление альпинистскими клубами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Управление альпинистами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Управление группами
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Планирование восхождений
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Регистрация начала и завершения восхождения
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Происшествия
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Аналитика
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Отчёты за выбранный период
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Используемые эндпоинты REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Используемые эндпоинты REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Управление данными клуба
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитика и отчёты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no4-vuejs">Лабораторная работа №4. Реализация клиентской части альпинистского клуба средствами Vue.js</h1>
+<p><strong>Вариант №15 «Альпинистский клуб»</strong></p>
+<h2 id="_1">Цель работы</h2>
+<p>Разработать клиентскую часть веб-приложения для альпинистского клуба с помощью Vue.js. Настроить взаимодействие с REST API, реализованным в лабораторной работе №3, и создать пользовательские интерфейсы для управления данными клуба.</p>
+<h2 id="_2">Описание приложения</h2>
+<p>Разработанное приложение предназначено для ведения учёта деятельности альпинистского клуба. Система позволяет хранить информацию о горах, маршрутах, клубах и альпинистах, формировать группы, планировать восхождения и фиксировать их результаты.</p>
+<p>В приложении предусмотрены две категории пользователей:</p>
+<ul>
+<li>Обычный пользователь может зарегистрироваться, войти в систему, просматривать и изменять данные своей учётной записи.</li>
+<li>Администратор дополнительно может управлять данными клуба, регистрировать восхождения и происшествия, просматривать аналитику и формировать отчёты.</li>
+</ul>
+<p>Для проверки работы приложения использован пример восхождения группы «Казбек-2026» на вершину Казбек по Южному маршруту.</p>
+<h2 id="_3">Используемые технологии</h2>
+<table>
+<thead>
+<tr>
+<th>Технология</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vue.js 3</td>
+<td>Разработка клиентской части приложения</td>
+</tr>
+<tr>
+<td>Vite</td>
+<td>Создание, запуск и сборка проекта</td>
+</tr>
+<tr>
+<td>Vue Router</td>
+<td>Настройка маршрутов и переходов между страницами</td>
+</tr>
+<tr>
+<td>Axios</td>
+<td>Отправка HTTP-запросов к серверу</td>
+</tr>
+<tr>
+<td>Vuetify</td>
+<td>Создание пользовательского интерфейса</td>
+</tr>
+<tr>
+<td>Material Design Icons</td>
+<td>Отображение иконок</td>
+</tr>
+<tr>
+<td>Django REST Framework</td>
+<td>Обработка запросов клиентской части</td>
+</tr>
+<tr>
+<td>Djoser</td>
+<td>Регистрация и авторизация пользователей</td>
+</tr>
+<tr>
+<td>django-cors-headers</td>
+<td>Настройка CORS</td>
+</tr>
+<tr>
+<td>PostgreSQL</td>
+<td>Хранение данных</td>
+</tr>
+<tr>
+<td>MkDocs</td>
+<td>Документация проекта</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">Структура проекта</h2>
+<p>Клиентская часть приложения расположена в папке <code>laboratory_work_4/climbing_club_frontend/</code>.</p>
+<p>Серверная часть используется из лабораторной работы №3 и расположена в папке <code>laboratory_work_3/climbing_club/</code>.</p>
+<h3 id="_5">Основные файлы</h3>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>src/main.js</code></td>
+<td>Создание приложения, подключение Vue Router и Vuetify</td>
+</tr>
+<tr>
+<td><code>src/App.vue</code></td>
+<td>Основной компонент приложения и навигационное меню</td>
+</tr>
+<tr>
+<td><code>src/api.js</code></td>
+<td>Настройка Axios, работа с токеном и данными пользователя</td>
+</tr>
+<tr>
+<td><code>src/router/index.js</code></td>
+<td>Маршрутизация и проверка прав доступа</td>
+</tr>
+<tr>
+<td><code>src/views/</code></td>
+<td>Страницы приложения</td>
+</tr>
+<tr>
+<td><code>src/components/</code></td>
+<td>Компоненты форм, таблиц и диалоговых окон</td>
+</tr>
+<tr>
+<td><code>package.json</code></td>
+<td>Зависимости и команды запуска проекта</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_6">Страницы приложения</h3>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Home.vue</code></td>
+<td>Главная страница</td>
+</tr>
+<tr>
+<td><code>Login.vue</code></td>
+<td>Авторизация</td>
+</tr>
+<tr>
+<td><code>Register.vue</code></td>
+<td>Регистрация</td>
+</tr>
+<tr>
+<td><code>Profile.vue</code></td>
+<td>Личный кабинет</td>
+</tr>
+<tr>
+<td><code>Mountains.vue</code></td>
+<td>Управление горами</td>
+</tr>
+<tr>
+<td><code>Routes.vue</code></td>
+<td>Управление маршрутами</td>
+</tr>
+<tr>
+<td><code>Clubs.vue</code></td>
+<td>Управление клубами</td>
+</tr>
+<tr>
+<td><code>Climbers.vue</code></td>
+<td>Управление альпинистами</td>
+</tr>
+<tr>
+<td><code>Teams.vue</code></td>
+<td>Управление группами</td>
+</tr>
+<tr>
+<td><code>Ascents.vue</code></td>
+<td>Планирование и регистрация восхождений</td>
+</tr>
+<tr>
+<td><code>Incidents.vue</code></td>
+<td>Просмотр происшествий</td>
+</tr>
+<tr>
+<td><code>Analytics.vue</code></td>
+<td>Просмотр аналитических данных</td>
+</tr>
+<tr>
+<td><code>Reports.vue</code></td>
+<td>Формирование отчётов за выбранный период</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_7">Настройка взаимодействия с серверной частью</h2>
+<p>Для выполнения запросов между клиентской и серверной частями была настроена поддержка CORS. В Django установлена библиотека <code>django-cors-headers</code>, приложение <code>corsheaders</code> добавлено в <code>INSTALLED_APPS</code>, а <code>CorsMiddleware</code> - в список <code>MIDDLEWARE</code>.</p>
+<p>В файле <code>settings.py</code> указаны разрешённые источники запросов.</p>
+<pre><code class="language-python">CORS_ALLOWED_ORIGINS = [
+    &quot;http://localhost:5173&quot;,
+    &quot;http://127.0.0.1:5173&quot;,
+]
+</code></pre>
+<p>Для взаимодействия с REST API в файле <code>src/api.js</code> создан экземпляр Axios с базовым адресом сервера.</p>
+<pre><code class="language-javascript">const api = axios.create({
+  baseURL: 'http://127.0.0.1:8000/'
+})
+</code></pre>
+<p>После успешной авторизации полученный токен сохраняется в <code>localStorage</code>. При отправке запросов токен автоматически добавляется в заголовок <code>Authorization</code>.</p>
+<pre><code class="language-javascript">api.interceptors.request.use(config =&gt; {
+  if (token.value) {
+    config.headers.Authorization = `Token ${token.value}`
+  }
+
+  return config
+})
+</code></pre>
+<p>Для получения данных используются GET-запросы, для создания записей - POST, для изменения - PUT и PATCH, для удаления - DELETE.</p>
+<h2 id="_8">Реализованные интерфейсы</h2>
+<h3 id="1">1. Главная страница</h3>
+<p>На главной странице размещены описание приложения и основные возможности системы. В верхней части страницы находится навигационное меню.</p>
+<p>Для администратора доступны разделы «Горы и маршруты», «Участники», «Восхождения» и «Статистика». Для перехода в личный кабинет необходимо нажать на имя пользователя.</p>
+<p><img alt="Главная страница приложения" src="../../images/lr4/1.png" /></p>
+<h3 id="2">2. Регистрация и авторизация</h3>
+<p>Для регистрации пользователь указывает имя пользователя, электронную почту, пароль и его подтверждение. Перед отправкой запроса проверяется заполнение полей и совпадение паролей.</p>
+<p>После успешной регистрации открывается страница авторизации.</p>
+<p><img alt="Регистрация пользователя" src="../../images/lr4/2.png" /></p>
+<p>Для входа в систему необходимо указать имя пользователя и пароль. После проверки данных сервер возвращает токен авторизации.</p>
+<p>При выходе из системы отправляется запрос на удаление токена, после чего данные авторизации удаляются из браузера.</p>
+<h3 id="3">3. Личный кабинет</h3>
+<p>В личном кабинете отображаются имя пользователя, роль, имя, фамилия и электронная почта.</p>
+<p>Пользователь может изменить имя, фамилию и электронную почту, а также установить новый пароль. Для изменения пароля необходимо указать текущий пароль и дважды ввести новый.</p>
+<p>После смены пароля выполняется повторная авторизация.</p>
+<p><img alt="Личный кабинет пользователя" src="../../images/lr4/3.png" /></p>
+<p>Для получения информации о роли пользователя на серверной стороне добавлен сериализатор <code>UserProfileSerializer</code>. Поле <code>is_staff</code> используется для определения доступных разделов приложения.</p>
+<p>Ограничение доступа реализовано с помощью Vue Router и проверки прав на стороне Django REST Framework.</p>
+<h3 id="4">4. Управление горами</h3>
+<p>В разделе «Горы» отображается таблица с названием вершины, страной, регионом и высотой в метрах.</p>
+<p>Администратор может добавить новую гору, изменить существующую запись или удалить её. При редактировании данные выбранной горы автоматически подставляются в форму.</p>
+<p>Перед удалением появляется диалоговое окно подтверждения. Удаление горы, с которой связаны маршруты, ограничено на стороне сервера.</p>
+<p><img alt="Управление горами" src="../../images/lr4/4.png" /></p>
+<p>Для реализации страницы используются компоненты <code>MountainList.vue</code> и <code>MountainForm.vue</code>.</p>
+<h3 id="5">5. Управление маршрутами и контрольными точками</h3>
+<p>При создании маршрута администратор указывает его название, выбирает гору из выпадающего списка и добавляет описание.</p>
+<p>Для каждого маршрута можно просмотреть, добавить, изменить и удалить контрольные точки. Каждая точка имеет порядковый номер, название, широту и долготу.</p>
+<p>При добавлении контрольной точки проверяется допустимость координат и уникальность порядкового номера в пределах маршрута.</p>
+<p>В качестве примера создан Южный маршрут на Казбек с тремя контрольными точками:</p>
+<ol>
+<li>Начало маршрута.</li>
+<li>Промежуточный лагерь.</li>
+<li>Вершина.</li>
+</ol>
+<p><img alt="Маршрут и контрольные точки" src="../../images/lr4/5.png" /></p>
+<p>Управление контрольными точками реализовано в компоненте <code>RoutePoints.vue</code>.</p>
+<h3 id="6">6. Управление альпинистскими клубами</h3>
+<p>В разделе «Клубы» отображается информация об альпинистских клубах.</p>
+<p>Для каждого клуба указываются название, страна, город, контактное лицо, электронная почта и телефон.</p>
+<p>Реализованы просмотр, добавление, редактирование и удаление записей. Удаление клуба ограничено при наличии связанных альпинистов или групп.</p>
+<p>Для проверки работы приложения создан клуб «Вершина» из Санкт-Петербурга.</p>
+<h3 id="7">7. Управление альпинистами</h3>
+<p>В разделе «Альпинисты» администратор может просматривать список альпинистов, добавлять новые записи, редактировать и удалять существующие.</p>
+<p>При создании записи указываются ФИО, адрес и принадлежность к клубу. Список клубов загружается с сервера и отображается в выпадающем списке.</p>
+<p>В клуб «Вершина» добавлены три альпиниста:</p>
+<ul>
+<li>Смирнов Александр Игоревич.</li>
+<li>Волкова Анна Дмитриевна.</li>
+<li>Орлов Максим Андреевич.</li>
+</ul>
+<h3 id="8">8. Управление группами</h3>
+<p>При создании группы указываются её название и клуб-организатор. Состав группы формируется из зарегистрированных в системе альпинистов.</p>
+<p>Для просмотра состава используется кнопка «Участники». Администратор может добавлять и удалять участников до начала восхождения.</p>
+<p>Альпинисты, которые уже входят в состав выбранной группы, исключаются из списка доступных для добавления.</p>
+<p>В качестве примера создана группа «Казбек-2026» из трёх участников. Организатором является клуб «Вершина».</p>
+<p><img alt="Состав группы Казбек-2026" src="../../images/lr4/6.png" /></p>
+<p>Работа с составом группы реализована в компоненте <code>TeamMembers.vue</code>.</p>
+<h3 id="9">9. Планирование восхождений</h3>
+<p>На странице «Восхождения» отображается список восхождений с указанием группы, маршрута, планируемых сроков и текущего статуса.</p>
+<p>Для создания восхождения администратор выбирает маршрут, группу, дату и время начала и окончания.</p>
+<p>В списке доступны группы, имеющие участников и ещё не связанные с другим восхождением.</p>
+<p>Время окончания должно быть позже времени начала.</p>
+<p>Для группы «Казбек-2026» запланировано восхождение со следующими параметрами.</p>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Гора</td>
+<td>Казбек</td>
+</tr>
+<tr>
+<td>Маршрут</td>
+<td>Южный маршрут</td>
+</tr>
+<tr>
+<td>Группа</td>
+<td>Казбек-2026</td>
+</tr>
+<tr>
+<td>Планируемое начало</td>
+<td>20.12.2026 08:00</td>
+</tr>
+<tr>
+<td>Планируемое окончание</td>
+<td>21.12.2026 18:00</td>
+</tr>
+<tr>
+<td>Плановая продолжительность</td>
+<td>1 день 10 часов</td>
+</tr>
+<tr>
+<td>Количество участников</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="10">10. Регистрация начала и завершения восхождения</h3>
+<p>Для запланированного восхождения доступна кнопка «Начать». В открывшейся форме администратор указывает фактическое время начала и отмечает участников, вышедших на маршрут.</p>
+<p>После регистрации начала статус восхождения изменяется на «В процессе».</p>
+<p>Для завершения восхождения администратор указывает фактическое время окончания и результат каждого вышедшего участника. При необходимости добавляются сведения о происшествиях и комментарий о состоянии группы.</p>
+<p>При наличии происшествия комментарий о состоянии группы является обязательным.</p>
+<p>Регистрация начала и завершения восхождения реализована в компонентах <code>AscentStart.vue</code> и <code>AscentFinish.vue</code>.</p>
+<p>Группа «Казбек-2026» начала восхождение 20.12.2026 в 08:15 и завершила его 21.12.2026 в 17:30.</p>
+<table>
+<thead>
+<tr>
+<th>Участник</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Смирнов Александр Игоревич</td>
+<td>Достиг вершины</td>
+</tr>
+<tr>
+<td>Волкова Анна Дмитриевна</td>
+<td>Достигла вершины</td>
+</tr>
+<tr>
+<td>Орлов Максим Андреевич</td>
+<td>Не достиг вершины</td>
+</tr>
+</tbody>
+</table>
+<p>Общий результат восхождения определяется на сервере. Если хотя бы один участник достиг вершины, восхождение считается успешным.</p>
+<p>В данном случае два участника достигли вершины, поэтому восхождение получило статус «Вершина достигнута».</p>
+<p><img alt="Результаты восхождения группы Казбек-2026" src="../../images/lr4/7.png" /></p>
+<h3 id="11">11. Происшествия</h3>
+<p>Регистрация происшествий выполняется при завершении восхождения.</p>
+<p>Для каждого происшествия указываются участник, тип происшествия, дата, время и описание. Время происшествия должно находиться в пределах фактического периода восхождения.</p>
+<p>Предусмотрены следующие типы происшествий:</p>
+<ul>
+<li>Травма.</li>
+<li>Пропажа без вести.</li>
+<li>Летальный исход.</li>
+<li>Другое.</li>
+</ul>
+<p>В разделе «Происшествия» отображается список зарегистрированных случаев. При нажатии на кнопку «Подробнее» открывается информация об участнике, группе, маршруте и обстоятельствах происшествия.</p>
+<p>Во время восхождения на Казбек 21.12.2026 в 10:30 Орлов Максим Андреевич получил травму голеностопного сустава и прекратил восхождение.</p>
+<p><img alt="Просмотр зарегистрированных происшествий" src="../../images/lr4/8.png" /></p>
+<h3 id="12">12. Аналитика</h3>
+<p>На странице «Аналитика» отображаются результаты трёх аналитических запросов, реализованных в лабораторной работе №3.</p>
+<ol>
+<li>Количество альпинистов, покоривших каждую вершину.</li>
+<li>Список вершин, на которые ещё не было успешных восхождений.</li>
+<li>Количество успешных восхождений каждого альпиниста на каждую гору.</li>
+</ol>
+<p>После завершения восхождения группы «Казбек-2026» получены следующие результаты.</p>
+<table>
+<thead>
+<tr>
+<th>Гора</th>
+<th>Количество альпинистов, достигших вершины</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Эльбрус</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Учебная вершина</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Казбек</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Монблан</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Белуха</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>В списке непокорённых вершин остались Учебная вершина, Монблан и Белуха.</p>
+<p>После успешного восхождения Казбек перестал отображаться в этом списке. У Смирнова и Волковой появилось по одному успешному восхождению на Казбек. У Орлова количество успешных восхождений осталось равным нулю.</p>
+<p><img alt="Результаты аналитических запросов" src="../../images/lr4/9.png" /></p>
+<h3 id="13">13. Отчёты за выбранный период</h3>
+<p>Для формирования отчёта администратор выбирает начальную и конечную даты периода и нажимает кнопку «Сформировать отчёт».</p>
+<p>Даты передаются на сервер в параметрах <code>date_from</code> и <code>date_to</code>. При выборе периода учитываются восхождения, фактическое время которых пересекается с указанным интервалом.</p>
+<p>На странице отображаются три таблицы:</p>
+<ol>
+<li>Отчёт по горам и группам с указанием количества участников.</li>
+<li>Список альпинистов, участвовавших в восхождениях за выбранный период.</li>
+<li>Список восхождений с фактическими датами и результатами.</li>
+</ol>
+<p>Для проверки выбран период с 01.12.2026 по 22.12.2026.</p>
+<table>
+<thead>
+<tr>
+<th>Гора</th>
+<th>Группа</th>
+<th>Количество участников</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Эльбрус</td>
+<td>Эльбрус-1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Учебная вершина</td>
+<td>Нет восхождений</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Казбек</td>
+<td>Казбек-2026</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Монблан</td>
+<td>Нет восхождений</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Белуха</td>
+<td>Нет восхождений</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Общее количество участий за выбранный период составило 5. Восхождения совершили две группы.</p>
+<p><img alt="Формирование отчёта за выбранный период" src="../../images/lr4/10.png" /></p>
+<h2 id="rest-api">Используемые эндпоинты REST API</h2>
+<h3 id="_9">Регистрация и авторизация</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Адрес</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/</code></td>
+<td>Регистрация пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/login/</code></td>
+<td>Авторизация и получение токена</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/logout/</code></td>
+<td>Выход из системы</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/me/</code></td>
+<td>Получение данных текущего пользователя</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>/auth/users/me/</code></td>
+<td>Изменение личных данных</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/set_password/</code></td>
+<td>Изменение пароля</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_10">Управление данными клуба</h3>
+<p>Для получения списка записей используется метод GET, для создания - POST. При редактировании и удалении к адресу ресурса добавляется идентификатор записи.</p>
+<table>
+<thead>
+<tr>
+<th>Адрес</th>
+<th>Методы</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/api/mountains/</code></td>
+<td>GET, POST, PUT, DELETE</td>
+<td>Управление горами</td>
+</tr>
+<tr>
+<td><code>/api/routes/</code></td>
+<td>GET, POST, PUT, DELETE</td>
+<td>Управление маршрутами</td>
+</tr>
+<tr>
+<td><code>/api/route-points/</code></td>
+<td>POST, PUT, DELETE</td>
+<td>Управление контрольными точками</td>
+</tr>
+<tr>
+<td><code>/api/clubs/</code></td>
+<td>GET, POST, PUT, DELETE</td>
+<td>Управление клубами</td>
+</tr>
+<tr>
+<td><code>/api/climbers/</code></td>
+<td>GET, POST, PUT, DELETE</td>
+<td>Управление альпинистами</td>
+</tr>
+<tr>
+<td><code>/api/teams/</code></td>
+<td>GET, POST, PUT, DELETE</td>
+<td>Управление группами</td>
+</tr>
+<tr>
+<td><code>/api/memberships/</code></td>
+<td>POST, DELETE</td>
+<td>Управление составом групп</td>
+</tr>
+<tr>
+<td><code>/api/ascents/</code></td>
+<td>GET, POST</td>
+<td>Просмотр и планирование восхождений</td>
+</tr>
+<tr>
+<td><code>/api/ascents/{id}/start/</code></td>
+<td>POST</td>
+<td>Регистрация начала восхождения</td>
+</tr>
+<tr>
+<td><code>/api/ascents/{id}/finish/</code></td>
+<td>POST</td>
+<td>Регистрация завершения восхождения</td>
+</tr>
+<tr>
+<td><code>/api/incidents/</code></td>
+<td>GET</td>
+<td>Просмотр происшествий</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_11">Аналитика и отчёты</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Адрес</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/mountains/summit-counts/</code></td>
+<td>Количество альпинистов, покоривших каждую вершину</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/mountains/unclimbed/</code></td>
+<td>Список непокорённых вершин</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/climbers/ascent-counts/</code></td>
+<td>Количество успешных восхождений каждого альпиниста</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/mountains/report/</code></td>
+<td>Отчёт по горам и группам за период</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/climbers/by-period/</code></td>
+<td>Список альпинистов за период</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/ascents/by-period/</code></td>
+<td>Список восхождений за период</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_12">Вывод</h2>
+<p>В ходе лабораторной работы была разработана клиентская часть приложения «Альпинистский клуб» с использованием Vue.js и Vuetify. Настроено взаимодействие с REST API через Axios и реализована маршрутизация между страницами.</p>
+<p>Реализованы регистрация, авторизация, изменение учётных данных и разграничение доступа пользователей. Созданы интерфейсы для управления данными клуба, формирования групп, планирования восхождений и регистрации их результатов.</p>
+<p>На примере группы «Казбек-2026» проверена последовательность действий от создания группы до завершения восхождения и регистрации происшествия. Полученные данные использованы для отображения аналитики и формирования отчёта за выбранный период.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
